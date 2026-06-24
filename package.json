@@ -1,0 +1,17 @@
+{
+  "name": "ai-visibility-engine",
+  "version": "0.1.0",
+  "description": "Find freshly-launched sites, prove they're invisible to AI search, rank the worst as prospects for the AI Visibility Fix service.",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "harvest": "node src/harvest.js",
+    "harvest:live": "DRY_RUN=false node src/harvest.js",
+    "test": "node tests/pipeline.test.js"
+  },
+  "optionalDependencies": {
+    "@supabase/supabase-js": "^2.45.0"
+  }
+}
